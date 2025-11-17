@@ -1,0 +1,64 @@
+{
+  "companies": [
+    {
+      "id": 1,
+      "name": "TechNova Solutions",
+      "industry": "Tech",
+      "location": "USA"
+    },
+    {
+      "id": 2,
+      "name": "FinEdge Capital",
+      "industry": "Finance",
+      "location": "India"
+    },
+    {
+      "id": 3,
+      "name": "RetailPoint",
+      "industry": "Retail",
+      "location": "UK"
+    },
+    {
+      "id": 4,
+      "name": "InnovateX Labs",
+      "industry": "Tech",
+      "location": "Germany"
+    },
+    {
+      "id": 5,
+      "name": "SafeBank Corp",
+      "industry": "Finance",
+      "location": "USA"
+    },
+    {
+      "id": 6,
+      "name": "MegaMart Retail",
+      "industry": "Retail",
+      "location": "India"
+    },
+    {
+      "id": 7,
+      "name": "Skyline Innovations",
+      "industry": "Tech",
+      "location": "Australia"
+    },
+    {
+      "id": 8,
+      "name": "UrbanStyle Retail",
+      "industry": "Retail",
+      "location": "Canada"
+    },
+    {
+      "id": 9,
+      "name": "GlobalFunds Group",
+      "industry": "Finance",
+      "location": "UK"
+    },
+    {
+      "id": 10,
+      "name": "BrightSoft Solutions",
+      "industry": "Tech",
+      "location": "USA"
+    }
+  ]
+}

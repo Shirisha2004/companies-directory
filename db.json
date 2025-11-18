@@ -1,6 +1,5 @@
-{
-  "companies": [
-    {
+ [
+   {
       "id": 1,
       "name": "TechNova Solutions",
       "industry": "Tech",
@@ -61,4 +60,4 @@
       "location": "USA"
     }
   ]
-}
+
